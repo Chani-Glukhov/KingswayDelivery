@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <!-- ID number that will be given to the next new order -->
+  <NextOrderId>50</NextOrderId>
+  <!-- ID number that will be given to the next new delivery -->
+  <NextDeliveryId>30</NextDeliveryId>
+  <!-- The current system clock (date and time) -->
+  <Clock>18/02/2026 00:12:53</Clock>
+  <!-- The manager's login ID -->
+  <ManagerId>123456789</ManagerId>
+  <!-- The manager's login password -->
+  <ManagerPassword>Yh4TC+W/S9Nmv+/LHM38nw==:MEnhj5Z1A0CbqS8rjDRvdA==</ManagerPassword>
+  <!-- The main address of the company -->
+  <CompanyAddress>Ma'ase Khoshev 3,Jerusalem</CompanyAddress>
+  <!-- The latitude of the company location -->
+  <Latitude>31.752241381842477</Latitude>
+  <!-- The longitude of the company location -->
+  <Longitude>35.21676330421691</Longitude>
+  <!-- Maximum air distance (in km) allowed for deliveries -->
+  <MaximumAirDistance>100</MaximumAirDistance>
+  <!-- Average driving speed for cars (km/h) -->
+  <AverageCarSpeed>90</AverageCarSpeed>
+  <!-- Average driving speed for motorcycles (km/h) -->
+  <AverageMotorcycleSpeed>100</AverageMotorcycleSpeed>
+  <!-- Average riding speed for bicycles (km/h) -->
+  <AverageBikeSpeed>30</AverageBikeSpeed>
+  <!-- Average walking speed (km/h) -->
+  <AverageLegSpeed>5</AverageLegSpeed>
+  <!-- Maximum allowed delivery time window -->
+  <MaximumDeliveryTimeRange>10</MaximumDeliveryTimeRange>
+  <!-- Time range (in days) after which a delivery is considered at risk of being late -->
+  <RiskRange>5</RiskRange>
+  <!-- Time range (in days) after which a courier is marked as inactive if no activity is detected -->
+  <InactivityTimeRange>30</InactivityTimeRange>
+</config>

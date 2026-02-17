@@ -1,0 +1,375 @@
+﻿<Window x:Class="PL.OrderListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PL"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}"
+        Title="Orders Management" 
+        Height="800" Width="1200"
+        WindowState="Maximized"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource LightBackgroundBrush}"
+        Loaded="Window_Loaded" 
+        Closed="Window_Closed">
+
+    <!-- Window resources: custom control templates, styles and shared visual rules -->
+    <Window.Resources>
+        <!-- ToggleButton arrow for ComboBox templates -->
+        <Style x:Key="ComboBoxToggleButtonStyle" TargetType="ToggleButton">
+            <Setter Property="OverridesDefaultStyle" Value="true"/>
+            <Setter Property="IsTabStop" Value="false"/>
+            <Setter Property="Focusable" Value="false"/>
+            <Setter Property="ClickMode" Value="Press"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border Background="Transparent" SnapsToDevicePixels="true">
+                            <Border BorderThickness="0" 
+                                    BorderBrush="Transparent" 
+                                    HorizontalAlignment="Right" 
+                                    Margin="0" 
+                                    SnapsToDevicePixels="true" 
+                                    Width="30">
+                                <Path Data="F1 M 0,0 L 2.667,2.66665 L 5.3334,0 L 5.3334,-1.78168 L 2.6667,0.88501 L0,-1.78168 L0,0 Z" 
+                                      Fill="{StaticResource PrimaryDarkGreenBrush}" 
+                                      HorizontalAlignment="Center" 
+                                      VerticalAlignment="Center"
+                                      Margin="0"/>
+                            </Border>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Filter ComboBox style used in the left filter panel -->
+        <Style x:Key="FilterComboBoxStyle" TargetType="ComboBox">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Padding" Value="10,0"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Margin" Value="20,5,20,15"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBox">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderThickness="1" 
+                                CornerRadius="10">
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Setter Property="BorderBrush" Value="{StaticResource SoftBorderBrush}"/>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding IsMouseOver, RelativeSource={RelativeSource TemplatedParent}}" Value="True">
+                                            <Setter Property="BorderBrush" Value="{StaticResource PrimaryGoldBrush}"/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="30"/>
+                                </Grid.ColumnDefinitions>
+                                <ContentPresenter Grid.Column="0"
+                                                  IsHitTestVisible="False" 
+                                                  Content="{TemplateBinding SelectionBoxItem}" 
+                                                  ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" 
+                                                  ContentTemplateSelector="{TemplateBinding ItemTemplateSelector}" 
+                                                  Margin="10,0,0,0" 
+                                                  VerticalAlignment="Center" 
+                                                  HorizontalAlignment="Left" />
+                                <ToggleButton Style="{StaticResource ComboBoxToggleButtonStyle}"
+                                              Grid.Column="1" 
+                                              Focusable="false" 
+                                              ClickMode="Press" 
+                                              IsChecked="{Binding Path=IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"/>
+                                <Popup Placement="Bottom" IsOpen="{TemplateBinding IsDropDownOpen}" AllowsTransparency="True" Focusable="False" PopupAnimation="Slide">
+                                    <Grid SnapsToDevicePixels="True" MinWidth="{TemplateBinding ActualWidth}" MaxHeight="{TemplateBinding MaxDropDownHeight}">
+                                        <Border Background="White" BorderThickness="1" BorderBrush="#E0E0E0" CornerRadius="10">
+                                            <ScrollViewer Margin="4,6,4,6" SnapsToDevicePixels="True">
+                                                <StackPanel IsItemsHost="True" KeyboardNavigation.DirectionalNavigation="Contained" />
+                                            </ScrollViewer>
+                                        </Border>
+                                    </Grid>
+                                </Popup>
+                            </Grid>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- DataGrid base style: consistent look for order grid -->
+        <Style x:Key="ModernDataGridStyle" TargetType="DataGrid">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="RowHeaderWidth" Value="0"/>
+            <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="#EEEEEE"/>
+            <Setter Property="VerticalGridLinesBrush" Value="Transparent"/>
+            <Setter Property="HeadersVisibility" Value="Column"/>
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+            <Setter Property="CanUserAddRows" Value="False"/>
+            <Setter Property="IsReadOnly" Value="True"/>
+            <Setter Property="SelectionMode" Value="Single"/>
+            <Setter Property="RowHeight" Value="45"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="ColumnHeaderHeight" Value="50"/>
+        </Style>
+
+        <!-- Column header style for DataGrid (applies to headers across this window) -->
+        <Style TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="{StaticResource PrimaryDarkGreenBrush}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="10,0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="BorderThickness" Value="0,0,0,2"/>
+            <Setter Property="BorderBrush" Value="{StaticResource PrimaryGoldBrush}"/>
+        </Style>
+
+        <!-- Row style: hover and selected visuals -->
+        <Style TargetType="DataGridRow">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#F1F8E9"/>
+                </Trigger>
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="#F2FBF6"/>
+                    <Setter Property="Foreground" Value="Black"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- Cell template: simple content presenter inside padded border -->
+        <Style TargetType="DataGridCell">
+            <Setter Property="Padding" Value="10,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="DataGridCell">
+                        <Border Padding="{TemplateBinding Padding}" 
+                                Background="{TemplateBinding Background}" 
+                                BorderBrush="Transparent" 
+                                BorderThickness="0">
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Setter Property="Foreground" Value="Black"/>
+                    <Setter Property="BorderThickness" Value="0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <!-- Main layout: left filter/controls panel and right orders grid -->
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left panel: filters, sort and create new order action -->
+        <Border Grid.Column="0" Style="{StaticResource ModernCardStyle}" Margin="0,0,20,0" VerticalAlignment="Stretch">
+            <StackPanel>
+                <TextBlock Text="📦 Orders Admin" FontSize="24" FontWeight="ExtraBold" Foreground="{StaticResource PrimaryDarkGreenBrush}" Margin="0,0,0,5"/>
+                <TextBlock Text="Track and manage shipments" FontSize="14" Foreground="Gray" Margin="0,0,0,25"/>
+
+                <!-- Filter by selector -->
+                <TextBlock Text="Filter By" FontWeight="Bold" Foreground="{StaticResource PrimaryDarkGreenBrush}" Margin="20,0,0,5"/>
+                <ComboBox ItemsSource="{Binding OrderInListFilterByValues}" 
+                          SelectedItem="{Binding FilterBy, Mode=TwoWay}"
+                          Style="{StaticResource FilterComboBoxStyle}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Path=., TargetNullValue='--- All Orders ---'}" />
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+
+                <!-- Filter value selector (enabled only when a FilterBy is chosen) -->
+                <TextBlock Text="Filter Value" FontWeight="Bold" Foreground="{StaticResource PrimaryDarkGreenBrush}" Margin="20,0,0,5"/>
+                <ComboBox ItemsSource="{Binding FilterValues}" 
+                          SelectedItem="{Binding FilterValue, Mode=TwoWay}"
+                          IsEnabled="{Binding FilterBy, Converter={StaticResource NullToBoolConverter}}"
+                          Style="{StaticResource FilterComboBoxStyle}"/>
+
+                <!-- Sort options -->
+                <TextBlock Text="Sort By" FontWeight="Bold" Foreground="{StaticResource PrimaryDarkGreenBrush}" Margin="20,0,0,5"/>
+                <ComboBox ItemsSource="{StaticResource OrderInListSortByCollectionKey}" 
+                          SelectedItem="{Binding SortBy, Mode=TwoWay}"
+                          Style="{StaticResource FilterComboBoxStyle}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Converter={StaticResource CamelCaseConverter}}" />
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+
+                <!-- Reset filters and create buttons -->
+                <Button Content="🔄 Reset Filters" Click="BtnResetFilters_Click"
+                        Style="{StaticResource ModernButtonStyle}"
+                        Background="Transparent" 
+                        Foreground="{StaticResource PrimaryDarkGreenBrush}"
+                        BorderBrush="{StaticResource SoftBorderBrush}"
+                        BorderThickness="1"
+                        Margin="20,5,20,20"/>
+
+                <Separator Background="{StaticResource SoftBorderBrush}" Margin="20,0,20,20"/>
+
+                <Button Content="+ Create New Order" 
+                        Click="BtnAddOrder_Click"
+                        Style="{StaticResource ModernButtonStyle}"
+                        Height="50" FontSize="16"
+                        Margin="20,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Right panel: orders DataGrid showing current orders list -->
+        <Border Grid.Column="1" Style="{StaticResource ModernCardStyle}" Padding="0" ClipToBounds="True">
+            <DataGrid ItemsSource="{Binding Orders}" 
+                      SelectedItem="{Binding SelectedOrder, Mode=TwoWay}"
+                      MouseDoubleClick="DgOrders_MouseDoubleClick"
+                      Style="{StaticResource ModernDataGridStyle}"
+                      GridLinesVisibility="Horizontal">
+
+                <DataGrid.Columns>
+
+                    <!-- ID column -->
+                    <DataGridTextColumn Header="ID" Binding="{Binding OrderId}" Width="80" FontWeight="SemiBold"/>
+
+                    <!-- Type column with left-aligned content -->
+                    <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="*">
+                        <DataGridTextColumn.HeaderStyle>
+                            <Style TargetType="DataGridColumnHeader" BasedOn="{StaticResource {x:Type DataGridColumnHeader}}">
+                                <Setter Property="HorizontalContentAlignment" Value="Left"/>
+                                <Setter Property="Padding" Value="20,0,0,0"/>
+                            </Style>
+                        </DataGridTextColumn.HeaderStyle>
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="HorizontalAlignment" Value="Left"/>
+                                <Setter Property="VerticalAlignment" Value="Center"/>
+                                <Setter Property="Margin" Value="20,0,0,0"/>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+                    </DataGridTextColumn>
+
+                    <!-- Status column: colored badge depending on status -->
+                    <DataGridTemplateColumn Header="Status" Width="140">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Border CornerRadius="10" Padding="8,4" HorizontalAlignment="Center">
+                                    <Border.Style>
+                                        <Style TargetType="Border">
+                                            <Setter Property="Background" Value="Transparent"/>
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding OrderStatus}" Value="Delivered">
+                                                    <Setter Property="Background" Value="#E8F5E9"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding OrderStatus}" Value="Cancelled">
+                                                    <Setter Property="Background" Value="#FFEBEE"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding OrderStatus}" Value="Open">
+                                                    <Setter Property="Background" Value="#E3F2FD"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding OrderStatus}" Value="InProgress">
+                                                    <Setter Property="Background" Value="#FFF8E1"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding OrderStatus}" Value="CostumerRefused">
+                                                    <Setter Property="Background" Value="#F3E5F5"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Border.Style>
+
+                                    <TextBlock FontWeight="Bold" FontSize="12" Text="{Binding OrderStatus}">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock">
+                                                <Setter Property="Foreground" Value="Black"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding OrderStatus}" Value="Delivered">
+                                                        <Setter Property="Foreground" Value="#2E7D32"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OrderStatus}" Value="Cancelled">
+                                                        <Setter Property="Foreground" Value="#C62828"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OrderStatus}" Value="Open">
+                                                        <Setter Property="Foreground" Value="#1565C0"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OrderStatus}" Value="InProgress">
+                                                        <Setter Property="Foreground" Value="#FBC02D"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OrderStatus}" Value="CostumerRefused">
+                                                        <Setter Property="Foreground" Value="#8E24AA"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+                                </Border>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <!-- Schedule column with color-coded text -->
+                    <DataGridTextColumn Header="Schedule" Binding="{Binding ScheduleStatus}" Width="130">
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="HorizontalAlignment" Value="Center"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="Foreground" Value="Black"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding ScheduleStatus}" Value="Late">
+                                        <Setter Property="Foreground" Value="#C62828"/>
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding ScheduleStatus}" Value="OnTime">
+                                        <Setter Property="Foreground" Value="#2E7D32"/>
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding ScheduleStatus}" Value="InRisk">
+                                        <Setter Property="Foreground" Value="#EF6C00"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+                    </DataGridTextColumn>
+
+                    <!-- Distance and remaining time columns -->
+                    <DataGridTextColumn Header="Air Distance" Binding="{Binding AirDistance, StringFormat={}{0:F2} km}" Width="100"/>
+                    <DataGridTextColumn Header="Remaining" Binding="{Binding RemainingTime, StringFormat={}{0:d\\.hh\\:mm\\:ss}}" Width="120"/>
+
+                    <!-- Action column: cancel button (visible when cancel allowed) -->
+                    <DataGridTemplateColumn Width="70">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Command="{Binding DataContext.CancelOrderCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                        Click="BtnCancelOrder_Click"
+                                        ToolTip="Cancel Order"
+                                        Style="{StaticResource ModernButtonStyle}"
+                                        Background="Transparent"
+                                        BorderThickness="0"
+                                        Padding="5" Height="35" Width="35">
+                                    <Button.Visibility>
+                                        <Binding Path="OrderStatus" Converter="{StaticResource CanCancelToVisibilityConverter}"/>
+                                    </Button.Visibility>
+                                    <Path Data="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 18.9,8.9L8.9,18.9A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,20A8,8 0 0,1 5.1,16.1L15.1,6.1A8,8 0 0,1 20,12A8,8 0 0,1 12,20Z" 
+                                          Fill="#C62828" Stretch="Uniform" Width="16" Height="16"/>
+                                </Button>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Window>

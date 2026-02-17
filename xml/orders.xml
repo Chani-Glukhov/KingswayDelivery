@@ -1,0 +1,803 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Orders>
+  <Order>
+    <Id>0</Id>
+    <TimeOpenOrder>2026-02-17T03:36:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Acetone Bottle</Description>
+    <Address>11 HaTamar St, Mevaseret Zion</Address>
+    <Longitude>35.145</Longitude>
+    <Latitude>31.805</Latitude>
+    <CustomerName>Eitan Regev</CustomerName>
+    <CustomerPhone>050-4580011</CustomerPhone>
+    <Volume>1</Volume>
+    <WeightKg>24</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>1</Id>
+    <TimeOpenOrder>2026-02-08T23:22:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Citric Acid Crystals</Description>
+    <Address>21 HaTe'ena St, Ramla</Address>
+    <Longitude>34.873611</Longitude>
+    <Latitude>31.929167</Latitude>
+    <CustomerName>Avital Avraham</CustomerName>
+    <CustomerPhone>056-7847352</CustomerPhone>
+    <Volume>9</Volume>
+    <WeightKg>10</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>2</Id>
+    <TimeOpenOrder>2026-02-09T16:14:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Silica Gel</Description>
+    <Address>16 HaDekel St, Har Adar</Address>
+    <Longitude>35.123611</Longitude>
+    <Latitude>31.838611</Latitude>
+    <CustomerName>Shai Peretz</CustomerName>
+    <CustomerPhone>055-8839167</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>1</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>3</Id>
+    <TimeOpenOrder>2026-02-08T18:04:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Hydrochloric Acid</Description>
+    <Address>29 HaNegev St, Ashdod</Address>
+    <Longitude>34.643611</Longitude>
+    <Latitude>31.801944</Latitude>
+    <CustomerName>Roni Navon</CustomerName>
+    <CustomerPhone>050-2924673</CustomerPhone>
+    <Volume>0</Volume>
+    <WeightKg>31</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>4</Id>
+    <TimeOpenOrder>2026-02-14T18:11:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Activated Charcoal</Description>
+    <Address>21 HaTe'ena St, Ramla</Address>
+    <Longitude>34.873611</Longitude>
+    <Latitude>31.929167</Latitude>
+    <CustomerName>Hadar Barak</CustomerName>
+    <CustomerPhone>053-7948034</CustomerPhone>
+    <Volume>5</Volume>
+    <WeightKg>8</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>5</Id>
+    <TimeOpenOrder>2026-02-13T21:34:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Calcium Hydroxide</Description>
+    <Address>40 HaRav Amital St, Yavne</Address>
+    <Longitude>34.738611</Longitude>
+    <Latitude>31.878611</Latitude>
+    <CustomerName>Omer Friedman</CustomerName>
+    <CustomerPhone>053-3645537</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>19</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>6</Id>
+    <TimeOpenOrder>2026-02-14T18:27:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Borax</Description>
+    <Address>10 HaPalmach St, Jerusalem</Address>
+    <Longitude>35.204567</Longitude>
+    <Latitude>31.765432</Latitude>
+    <CustomerName>Nadav Mizrahi</CustomerName>
+    <CustomerPhone>055-1288384</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>28</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>7</Id>
+    <TimeOpenOrder>2026-02-16T05:22:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Petroleum Ether</Description>
+    <Address>29 HaNegev St, Ashdod</Address>
+    <Longitude>34.643611</Longitude>
+    <Latitude>31.801944</Latitude>
+    <CustomerName>Noa Peretz</CustomerName>
+    <CustomerPhone>052-4630245</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>41</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>8</Id>
+    <TimeOpenOrder>2026-02-15T13:11:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Mortar &amp; Pestle</Description>
+    <Address>27 HaShoshan St, Ramat Gan</Address>
+    <Longitude>34.814167</Longitude>
+    <Latitude>32.08</Latitude>
+    <CustomerName>Itay Cohen</CustomerName>
+    <CustomerPhone>059-1075975</CustomerPhone>
+    <Volume>0</Volume>
+    <WeightKg>47</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>9</Id>
+    <TimeOpenOrder>2026-02-06T19:19:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Lab Apron</Description>
+    <Address>10 HaPalmach St, Jerusalem</Address>
+    <Longitude>35.204567</Longitude>
+    <Latitude>31.765432</Latitude>
+    <CustomerName>Hila Halevi</CustomerName>
+    <CustomerPhone>056-1349099</CustomerPhone>
+    <Volume>13</Volume>
+    <WeightKg>0</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>10</Id>
+    <TimeOpenOrder>2026-02-14T13:21:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Dropper Bottles</Description>
+    <Address>17 HaShikma St, Shoham</Address>
+    <Longitude>34.935</Longitude>
+    <Latitude>31.998611</Latitude>
+    <CustomerName>Erez Dayan</CustomerName>
+    <CustomerPhone>059-1645539</CustomerPhone>
+    <Volume>9</Volume>
+    <WeightKg>17</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>11</Id>
+    <TimeOpenOrder>2026-02-17T18:17:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Copper Sulfate</Description>
+    <Address>1 David Remez St, Jerusalem</Address>
+    <Longitude>35.21371</Longitude>
+    <Latitude>31.768319</Latitude>
+    <CustomerName>Itay Cohen</CustomerName>
+    <CustomerPhone>052-4645576</CustomerPhone>
+    <Volume>11</Volume>
+    <WeightKg>59</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>12</Id>
+    <TimeOpenOrder>2026-02-13T14:47:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Silica Gel</Description>
+    <Address>15 Rothschild St, Rishon LeZion</Address>
+    <Longitude>34.804167</Longitude>
+    <Latitude>31.963056</Latitude>
+    <CustomerName>Hanan Dayan</CustomerName>
+    <CustomerPhone>056-1694644</CustomerPhone>
+    <Volume>10</Volume>
+    <WeightKg>35</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>13</Id>
+    <TimeOpenOrder>2026-02-16T18:34:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Hydrochloric Acid</Description>
+    <Address>1 David Remez St, Jerusalem</Address>
+    <Longitude>35.21371</Longitude>
+    <Latitude>31.768319</Latitude>
+    <CustomerName>Hanan Dayan</CustomerName>
+    <CustomerPhone>059-4686017</CustomerPhone>
+    <Volume>13</Volume>
+    <WeightKg>20</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>14</Id>
+    <TimeOpenOrder>2026-02-08T20:30:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Lemon Extract</Description>
+    <Address>20 HaAtzmaut Blvd, Lod</Address>
+    <Longitude>34.888611</Longitude>
+    <Latitude>31.951944</Latitude>
+    <CustomerName>Gal Levi</CustomerName>
+    <CustomerPhone>058-5106197</CustomerPhone>
+    <Volume>8</Volume>
+    <WeightKg>37</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>15</Id>
+    <TimeOpenOrder>2026-02-09T15:36:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Activated Charcoal</Description>
+    <Address>47 HaRav Aviner St, Caesarea</Address>
+    <Longitude>34.9</Longitude>
+    <Latitude>32.5</Latitude>
+    <CustomerName>Asaf Mizrahi</CustomerName>
+    <CustomerPhone>057-1740426</CustomerPhone>
+    <Volume>6</Volume>
+    <WeightKg>38</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>16</Id>
+    <TimeOpenOrder>2026-02-13T09:02:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Glycerin</Description>
+    <Address>15 Rothschild St, Rishon LeZion</Address>
+    <Longitude>34.804167</Longitude>
+    <Latitude>31.963056</Latitude>
+    <CustomerName>Hanan Dayan</CustomerName>
+    <CustomerPhone>050-3374984</CustomerPhone>
+    <Volume>0</Volume>
+    <WeightKg>15</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>17</Id>
+    <TimeOpenOrder>2026-02-15T22:46:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Alum</Description>
+    <Address>43 HaRav Ariel St, Rosh HaAyin</Address>
+    <Longitude>34.97</Longitude>
+    <Latitude>32.083611</Latitude>
+    <CustomerName>Noa Peretz</CustomerName>
+    <CustomerPhone>053-5837561</CustomerPhone>
+    <Volume>10</Volume>
+    <WeightKg>38</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>18</Id>
+    <TimeOpenOrder>2026-02-06T05:33:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Mortar &amp; Pestle</Description>
+    <Address>4 HaNassi St, Rehovot</Address>
+    <Longitude>34.811389</Longitude>
+    <Latitude>31.894722</Latitude>
+    <CustomerName>Noga Navon</CustomerName>
+    <CustomerPhone>050-7744831</CustomerPhone>
+    <Volume>14</Volume>
+    <WeightKg>34</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>19</Id>
+    <TimeOpenOrder>2026-02-11T18:59:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Soap Base</Description>
+    <Address>16 HaDekel St, Har Adar</Address>
+    <Longitude>35.123611</Longitude>
+    <Latitude>31.838611</Latitude>
+    <CustomerName>Eitan Regev</CustomerName>
+    <CustomerPhone>053-4904803</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>27</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>20</Id>
+    <TimeOpenOrder>2026-02-14T00:25:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Vanillin Powder</Description>
+    <Address>47 HaRav Aviner St, Caesarea</Address>
+    <Longitude>34.9</Longitude>
+    <Latitude>32.5</Latitude>
+    <CustomerName>Tal Shapiro</CustomerName>
+    <CustomerPhone>052-2270216</CustomerPhone>
+    <Volume>14</Volume>
+    <WeightKg>57</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>21</Id>
+    <TimeOpenOrder>2026-02-16T21:31:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Sodium Carbonate</Description>
+    <Address>8 Weizmann St, Tel Aviv</Address>
+    <Longitude>34.780278</Longitude>
+    <Latitude>32.080556</Latitude>
+    <CustomerName>Asaf Mizrahi</CustomerName>
+    <CustomerPhone>055-9094053</CustomerPhone>
+    <Volume>7</Volume>
+    <WeightKg>39</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>22</Id>
+    <TimeOpenOrder>2026-02-15T03:50:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Litmus Paper</Description>
+    <Address>17 HaShikma St, Shoham</Address>
+    <Longitude>34.935</Longitude>
+    <Latitude>31.998611</Latitude>
+    <CustomerName>Yonatan Ashkenazi</CustomerName>
+    <CustomerPhone>059-8011534</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>24</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>23</Id>
+    <TimeOpenOrder>2026-02-13T05:11:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Citric Acid</Description>
+    <Address>18 HaRimon St, Kiryat Ono</Address>
+    <Longitude>34.859167</Longitude>
+    <Latitude>32.052222</Latitude>
+    <CustomerName>Shani Avraham</CustomerName>
+    <CustomerPhone>052-7431369</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>47</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>24</Id>
+    <TimeOpenOrder>2026-02-09T17:04:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Silica Gel</Description>
+    <Address>36 HaRav Elyashiv St, Beitar Illit</Address>
+    <Longitude>35.115</Longitude>
+    <Latitude>31.705</Latitude>
+    <CustomerName>Daniel Ben-David</CustomerName>
+    <CustomerPhone>054-9768078</CustomerPhone>
+    <Volume>14</Volume>
+    <WeightKg>16</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>25</Id>
+    <TimeOpenOrder>2026-02-17T13:29:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Potassium Nitrate</Description>
+    <Address>48 HaRav Lichtenstein St, Binyamina</Address>
+    <Longitude>34.95</Longitude>
+    <Latitude>32.52</Latitude>
+    <CustomerName>Dani Cohen</CustomerName>
+    <CustomerPhone>052-8097413</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>34</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>26</Id>
+    <TimeOpenOrder>2026-02-13T03:55:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Mortar &amp; Pestle</Description>
+    <Address>16 HaDekel St, Har Adar</Address>
+    <Longitude>35.123611</Longitude>
+    <Latitude>31.838611</Latitude>
+    <CustomerName>Boaz Mizrahi</CustomerName>
+    <CustomerPhone>057-4974083</CustomerPhone>
+    <Volume>3</Volume>
+    <WeightKg>37</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>27</Id>
+    <TimeOpenOrder>2026-02-08T07:39:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Sodium Bicarbonate</Description>
+    <Address>1 David Remez St, Jerusalem</Address>
+    <Longitude>35.21371</Longitude>
+    <Latitude>31.768319</Latitude>
+    <CustomerName>Omer Friedman</CustomerName>
+    <CustomerPhone>050-1248260</CustomerPhone>
+    <Volume>10</Volume>
+    <WeightKg>7</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>28</Id>
+    <TimeOpenOrder>2026-02-07T03:52:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Magnesium Sulfate</Description>
+    <Address>38 HaRav Ovadia St, Tzur Hadassah</Address>
+    <Longitude>35.095</Longitude>
+    <Latitude>31.735</Latitude>
+    <CustomerName>Alon Regev</CustomerName>
+    <CustomerPhone>057-6739704</CustomerPhone>
+    <Volume>13</Volume>
+    <WeightKg>21</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>29</Id>
+    <TimeOpenOrder>2026-02-10T06:10:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Baking Soda</Description>
+    <Address>32 HaRav Uziel St, Ramat Hasharon</Address>
+    <Longitude>34.843611</Longitude>
+    <Latitude>32.146944</Latitude>
+    <CustomerName>Erez Dayan</CustomerName>
+    <CustomerPhone>056-4481703</CustomerPhone>
+    <Volume>13</Volume>
+    <WeightKg>1</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>30</Id>
+    <TimeOpenOrder>2026-02-14T11:42:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Sodium Carbonate</Description>
+    <Address>17 HaShikma St, Shoham</Address>
+    <Longitude>34.935</Longitude>
+    <Latitude>31.998611</Latitude>
+    <CustomerName>Maayan Goldberg</CustomerName>
+    <CustomerPhone>053-8056423</CustomerPhone>
+    <Volume>5</Volume>
+    <WeightKg>43</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>31</Id>
+    <TimeOpenOrder>2026-02-07T13:47:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Citric Acid</Description>
+    <Address>50 HaRav Eliezer St, Kadima</Address>
+    <Longitude>34.933611</Longitude>
+    <Latitude>32.25</Latitude>
+    <CustomerName>Nadav Mizrahi</CustomerName>
+    <CustomerPhone>058-9359489</CustomerPhone>
+    <Volume>6</Volume>
+    <WeightKg>12</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>32</Id>
+    <TimeOpenOrder>2026-02-16T21:10:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Hydrogen Peroxide</Description>
+    <Address>42 HaRav Druckman St, Ganei Tikva</Address>
+    <Longitude>34.88</Longitude>
+    <Latitude>32.06</Latitude>
+    <CustomerName>Shira Levi</CustomerName>
+    <CustomerPhone>058-3263312</CustomerPhone>
+    <Volume>1</Volume>
+    <WeightKg>43</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>33</Id>
+    <TimeOpenOrder>2026-02-15T10:05:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Alum</Description>
+    <Address>29 HaNegev St, Ashdod</Address>
+    <Longitude>34.643611</Longitude>
+    <Latitude>31.801944</Latitude>
+    <CustomerName>Asaf Mizrahi</CustomerName>
+    <CustomerPhone>055-8470315</CustomerPhone>
+    <Volume>2</Volume>
+    <WeightKg>45</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>34</Id>
+    <TimeOpenOrder>2026-02-08T19:21:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>pH Paper Strips</Description>
+    <Address>42 HaRav Druckman St, Ganei Tikva</Address>
+    <Longitude>34.88</Longitude>
+    <Latitude>32.06</Latitude>
+    <CustomerName>Amit Halevi</CustomerName>
+    <CustomerPhone>055-6416488</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>38</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>35</Id>
+    <TimeOpenOrder>2026-02-06T20:46:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Litmus Paper</Description>
+    <Address>43 HaRav Ariel St, Rosh HaAyin</Address>
+    <Longitude>34.97</Longitude>
+    <Latitude>32.083611</Latitude>
+    <CustomerName>Nitzan Levi</CustomerName>
+    <CustomerPhone>050-7025703</CustomerPhone>
+    <Volume>5</Volume>
+    <WeightKg>48</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>36</Id>
+    <TimeOpenOrder>2026-02-13T04:44:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Zinc Powder</Description>
+    <Address>38 HaRav Ovadia St, Tzur Hadassah</Address>
+    <Longitude>35.095</Longitude>
+    <Latitude>31.735</Latitude>
+    <CustomerName>Maayan Goldberg</CustomerName>
+    <CustomerPhone>050-7229337</CustomerPhone>
+    <Volume>14</Volume>
+    <WeightKg>24</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>37</Id>
+    <TimeOpenOrder>2026-02-07T11:47:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Test Tubes</Description>
+    <Address>14 HaZayit St, Givat Ze'ev</Address>
+    <Longitude>35.170833</Longitude>
+    <Latitude>31.845833</Latitude>
+    <CustomerName>Ruth Barak</CustomerName>
+    <CustomerPhone>050-2573158</CustomerPhone>
+    <Volume>6</Volume>
+    <WeightKg>46</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>38</Id>
+    <TimeOpenOrder>2026-02-15T11:40:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Zinc Powder</Description>
+    <Address>23 HaYasmin St, Ra'anana</Address>
+    <Longitude>34.873611</Longitude>
+    <Latitude>32.184167</Latitude>
+    <CustomerName>Michal Goldberg</CustomerName>
+    <CustomerPhone>058-5823376</CustomerPhone>
+    <Volume>0</Volume>
+    <WeightKg>44</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>39</Id>
+    <TimeOpenOrder>2026-02-06T10:03:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Magnesium Carbonate</Description>
+    <Address>21 HaTe'ena St, Ramla</Address>
+    <Longitude>34.873611</Longitude>
+    <Latitude>31.929167</Latitude>
+    <CustomerName>Eitan Regev</CustomerName>
+    <CustomerPhone>058-1805342</CustomerPhone>
+    <Volume>7</Volume>
+    <WeightKg>24</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>40</Id>
+    <TimeOpenOrder>2026-02-06T04:11:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Glycerin</Description>
+    <Address>18 HaRimon St, Kiryat Ono</Address>
+    <Longitude>34.859167</Longitude>
+    <Latitude>32.052222</Latitude>
+    <CustomerName>Itay Cohen</CustomerName>
+    <CustomerPhone>058-8208469</CustomerPhone>
+    <Volume>10</Volume>
+    <WeightKg>28</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>41</Id>
+    <TimeOpenOrder>2026-02-16T01:37:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Hydrogen Peroxide</Description>
+    <Address>8 Weizmann St, Tel Aviv</Address>
+    <Longitude>34.780278</Longitude>
+    <Latitude>32.080556</Latitude>
+    <CustomerName>Noam Ben-David</CustomerName>
+    <CustomerPhone>053-6412029</CustomerPhone>
+    <Volume>0</Volume>
+    <WeightKg>2</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>42</Id>
+    <TimeOpenOrder>2026-02-13T18:08:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Plastic Stirring Rods</Description>
+    <Address>27 HaShoshan St, Ramat Gan</Address>
+    <Longitude>34.814167</Longitude>
+    <Latitude>32.08</Latitude>
+    <CustomerName>Yonatan Ashkenazi</CustomerName>
+    <CustomerPhone>054-7635094</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>37</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>43</Id>
+    <TimeOpenOrder>2026-02-12T11:01:53</TimeOpenOrder>
+    <TypeOfTheOrder>Wholesale</TypeOfTheOrder>
+    <Description>Safety Gloves</Description>
+    <Address>45 HaRav Yisraeli St, Hadera</Address>
+    <Longitude>34.92</Longitude>
+    <Latitude>32.435</Latitude>
+    <CustomerName>Hila Halevi</CustomerName>
+    <CustomerPhone>059-1928272</CustomerPhone>
+    <Volume>11</Volume>
+    <WeightKg>53</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>44</Id>
+    <TimeOpenOrder>2026-02-14T09:29:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Lab Apron</Description>
+    <Address>16 HaDekel St, Har Adar</Address>
+    <Longitude>35.123611</Longitude>
+    <Latitude>31.838611</Latitude>
+    <CustomerName>Nitzan Levi</CustomerName>
+    <CustomerPhone>053-1358608</CustomerPhone>
+    <Volume>9</Volume>
+    <WeightKg>4</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>45</Id>
+    <TimeOpenOrder>2026-02-15T17:11:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Calcium Hydroxide</Description>
+    <Address>50 HaRav Eliezer St, Kadima</Address>
+    <Longitude>34.933611</Longitude>
+    <Latitude>32.25</Latitude>
+    <CustomerName>Yaara Goldberg</CustomerName>
+    <CustomerPhone>058-9403401</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>49</WeightKg>
+    <Fragile>true</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>46</Id>
+    <TimeOpenOrder>2026-02-09T04:03:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Potassium Nitrate</Description>
+    <Address>48 HaRav Lichtenstein St, Binyamina</Address>
+    <Longitude>34.95</Longitude>
+    <Latitude>32.52</Latitude>
+    <CustomerName>Nitzan Levi</CustomerName>
+    <CustomerPhone>054-7412898</CustomerPhone>
+    <Volume>3</Volume>
+    <WeightKg>21</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>47</Id>
+    <TimeOpenOrder>2026-02-13T01:23:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Copper Wire</Description>
+    <Address>10 HaPalmach St, Jerusalem</Address>
+    <Longitude>35.204567</Longitude>
+    <Latitude>31.765432</Latitude>
+    <CustomerName>Talia Kaplan</CustomerName>
+    <CustomerPhone>058-6032601</CustomerPhone>
+    <Volume>4</Volume>
+    <WeightKg>27</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>48</Id>
+    <TimeOpenOrder>2026-02-17T07:19:53</TimeOpenOrder>
+    <TypeOfTheOrder>Business</TypeOfTheOrder>
+    <Description>Soap Base</Description>
+    <Address>32 HaRav Uziel St, Ramat Hasharon</Address>
+    <Longitude>34.843611</Longitude>
+    <Latitude>32.146944</Latitude>
+    <CustomerName>Yaakov Katz</CustomerName>
+    <CustomerPhone>055-1895405</CustomerPhone>
+    <Volume>12</Volume>
+    <WeightKg>57</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>true</RequiresCooling>
+    <HazardousMaterials>false</HazardousMaterials>
+  </Order>
+  <Order>
+    <Id>49</Id>
+    <TimeOpenOrder>2026-02-16T09:01:53</TimeOpenOrder>
+    <TypeOfTheOrder>Private</TypeOfTheOrder>
+    <Description>Baking Soda</Description>
+    <Address>44 HaRav Levanon St, Pardes Hanna</Address>
+    <Longitude>34.99</Longitude>
+    <Latitude>32.47</Latitude>
+    <CustomerName>Omer Friedman</CustomerName>
+    <CustomerPhone>050-7420004</CustomerPhone>
+    <Volume>14</Volume>
+    <WeightKg>21</WeightKg>
+    <Fragile>false</Fragile>
+    <RequiresCooling>false</RequiresCooling>
+    <HazardousMaterials>true</HazardousMaterials>
+  </Order>
+</Orders>
